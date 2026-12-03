@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Athul Krishna K - Mechanical Engineering Student Portfolio">
+<title>Athul Krishna K | Portfolio</title>
+<style>
+:root{--red:#ef3038;--bg:#090909;--card:#151515;--muted:#aaa;--white:#f5f5f5}
+*{box-sizing:border-box;margin:0;padding:0;scroll-behavior:smooth}
+body{background:var(--bg);color:var(--white);font-family:Arial,Helvetica,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+header{position:sticky;top:0;z-index:10;background:#101010ed;border-bottom:1px solid #292929;padding:15px 7%;display:flex;align-items:center;justify-content:space-between;gap:15px}
+.logo{font-size:25px;font-weight:900;letter-spacing:2px;color:var(--red)}
+nav{display:flex;gap:20px;flex-wrap:wrap}
+nav a{font-size:13px;color:#ddd} nav a:hover{color:var(--red)}
+.menu{display:none;background:none;border:0;color:white;font-size:25px}
+.hero{min-height:78vh;display:flex;align-items:center;padding:75px 9%;background:radial-gradient(ellipse at 85% 35%,#401014 0%,#17090a 35%,#090909 72%)}
+.hero-content{max-width:680px}.eyebrow{color:var(--red);font-size:12px;font-weight:bold;letter-spacing:3px}
+h1{font-size:clamp(42px,8vw,78px);line-height:1.04;margin:18px 0;font-weight:900;letter-spacing:-2px}
+h1 span,.heading span{color:var(--red)}.intro{color:#c4c4c4;max-width:550px;font-size:16px}
+.btn{display:inline-block;margin:23px 9px 0 0;padding:12px 19px;background:var(--red);border:1px solid var(--red);border-radius:4px;color:white;font-size:12px;font-weight:bold;cursor:pointer}
+.btn.alt{background:transparent}.btn:hover{background:transparent;color:var(--red)}
+section{padding:65px 9%;border-top:1px solid #222}section:nth-of-type(even){background:#101010}
+.heading{font-size:29px;font-weight:800;margin-bottom:25px}.muted{color:var(--muted);font-size:14px;line-height:1.8}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:22px}
+.tile{background:var(--card);border:1px solid #2b2b2b;border-radius:10px;padding:22px}
+.tile h3{font-size:16px;margin:8px 0}.tile p{font-size:13px;color:var(--muted);line-height:1.7}
+.icon{font-size:25px;color:var(--red)}
+.tag{display:inline-block;background:#291214;color:#ff8589;border:1px solid #552126;border-radius:20px;padding:7px 12px;font-size:12px;margin:4px}
+.timeline{border-left:2px solid var(--red);padding:5px 0 5px 20px}
+.project{border:1px dashed #555;background:#111;padding:25px;border-radius:9px}
+.contact{text-align:center}.contact a{color:#ff777c;overflow-wrap:anywhere}
+footer{text-align:center;padding:25px;background:#080808;color:#888;border-top:1px solid #292929;font-size:12px}
+@media(max-width:650px){header{padding:14px 5%;flex-wrap:wrap}.menu{display:block}nav{display:none;flex-direction:column;width:100%;padding:10px 0}nav.open{display:flex}.hero{min-height:70vh;padding:60px 7%}section{padding:48px 7%}.grid{grid-template-columns:1fr}.heading{font-size:26px}}
+</style>
+</head>
+<body>
+<header>
+<a class="logo" href="#home">ATHUL<span style="color:white">.</span></a>
+<button class="menu" id="menuBtn" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+<nav id="nav">
+<a href="#home">HOME</a><a href="#about">ABOUT</a><a href="#skills">SKILLS</a><a href="#education">EDUCATION</a><a href="#projects">PROJECTS</a><a href="#contact">CONTACT</a>
+</nav>
+</header>
+<main>
+<section class="hero" id="home"><div class="hero-content">
+<div class="eyebrow">MECHANICAL ENGINEERING STUDENT</div>
+<h1>ATHUL<br><span>KRISHNA K.</span></h1>
+<p class="intro">Aspiring Mechanical Engineer passionate about workshop practice, welding, engineering drawing and manufacturing technology. Learning, building and growing every day.</p>
+<a class="btn" href="#about">EXPLORE MY PORTFOLIO ↘</a><a class="btn alt" href="#contact">CONTACT ME</a>
+</div></section>
+<section id="about"><h2 class="heading">ABOUT <span>ME</span></h2>
+<p class="muted">I am Athul Krishna K, a Mechanical Engineering diploma student at SSM Polytechnic College, Tirur. I am interested in mechanical systems, manufacturing processes, workshop activities and technical drawing. I am eager to improve my practical abilities and technical knowledge through learning and hands-on experience.</p>
+<div class="grid"><div class="tile"><div class="icon">⌖</div><h3>College</h3><p>SSM Polytechnic College, Tirur</p></div><div class="tile"><div class="icon">⚙</div><h3>Department</h3><p>Mechanical Engineering</p></div></div></section>
+<section id="skills"><h2 class="heading">TECHNICAL <span>SKILLS</span></h2><p class="muted">My current areas of learning and practical interest.</p>
+<div style="margin-top:15px"><span class="tag">Welding fundamentals</span><span class="tag">Workshop practice</span><span class="tag">AutoCAD – Basic</span><span class="tag">Engineering drawing</span><span class="tag">Mechanical operations</span><span class="tag">Manufacturing processes</span></div>
+<div class="grid"><div class="tile"><div class="icon">⚒</div><h3>Workshop & Fabrication</h3><p>Learning workshop tools, welding fundamentals and fabrication practices.</p></div><div class="tile"><div class="icon">▧</div><h3>CAD & Drawing</h3><p>Developing knowledge of AutoCAD and engineering drawing.</p></div><div class="tile"><div class="icon">⚙</div><h3>Manufacturing</h3><p>Interested in machining, production and manufacturing technology.</p></div><div class="tile"><div class="icon">⌁</div><h3>Maintenance</h3><p>Interested in mechanical systems and maintenance practices.</p></div></div></section>
+<section id="education"><h2 class="heading">MY <span>EDUCATION</span></h2><div class="timeline"><div class="eyebrow">2026 — 2028</div><h3 style="margin:10px 0 5px">Diploma in Mechanical Engineering</h3><p class="muted">SSM Polytechnic College, Tirur</p><span class="tag">Currently pursuing</span></div></section>
+<section id="projects"><h2 class="heading">PROJECTS & <span>EXPERIENCE</span></h2><div class="project"><div class="icon">＋</div><h3 style="margin:10px 0">Projects coming soon</h3><p class="muted">I have not completed any projects yet. This section will be updated with academic projects, workshop activities and practical work as I progress through my diploma.</p></div></section>
+<section id="strengths"><h2 class="heading">PERSONAL <span>STRENGTHS</span></h2><div class="grid"><div class="tile"><h3>01 / Quick learner</h3><p>Enthusiastic about learning new technical skills.</p></div><div class="tile"><h3>02 / Teamwork</h3><p>Ready to collaborate and learn with others.</p></div><div class="tile"><h3>03 / Positive attitude</h3><p>Committed to improving and developing.</p></div><div class="tile"><h3>04 / Practical interest</h3><p>Enjoys hands-on mechanical learning.</p></div></div></section>
+<section class="contact" id="contact"><h2 class="heading">LET'S <span>CONNECT</span></h2><p class="muted">Interested in connecting about mechanical engineering, training and learning opportunities? Get in touch.</p>
+<div class="tile" style="margin-top:20px"><p>PHONE<br><a href="tel:7907837267">7907837267</a></p><p style="margin-top:14px">EMAIL<br><a href="mailto:athulkizhakkayil08@gmail.com">athulkizhakkayil08@gmail.com</a></p><button class="btn" id="copyEmail">COPY EMAIL ADDRESS</button><p id="copyStatus" class="muted" aria-live="polite"></p></div></section>
+</main>
+<footer>© 2026 ATHUL KRISHNA K. · ASPIRING MECHANICAL ENGINEER</footer>
+<script>
+const menuBtn=document.getElementById('menuBtn'),nav=document.getElementById('nav');
+menuBtn.addEventListener('click',()=>{const opened=nav.classList.toggle('open');menuBtn.setAttribute('aria-expanded',String(opened));});
+nav.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{nav.classList.remove('open');menuBtn.setAttribute('aria-expanded','false');}));
+document.getElementById('copyEmail').addEventListener('click',async()=>{const status=document.getElementById('copyStatus');try{await navigator.clipboard.writeText('athulkizhakkayil08@gmail.com');status.textContent='Email address copied!';}catch{status.textContent='Email: athulkizhakkayil08@gmail.com';}});
+</script>
+</body>
+</html>
